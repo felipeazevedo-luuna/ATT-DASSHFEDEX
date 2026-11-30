@@ -13722,9 +13722,42 @@
       "nf": "123865",
       "carrier": "Mira",
       "origem": "ja_tinha_baixa"
+    },
+    "SAL-ORD-261121d3acd4c8|124531": {
+      "data": "2026-11-30T12:41:36-03:00",
+      "sales_order": "SAL-ORD-261121d3acd4c8",
+      "nf": "124531",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001245311433932609",
+      "arrangement": "RODONAVES - 2026-11-24 08:27:18",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/e0150828bf"
+    },
+    "SAL-ORD-261126019f3cd1|125374": {
+      "data": "2026-11-30T12:42:14-03:00",
+      "sales_order": "SAL-ORD-261126019f3cd1",
+      "nf": "125374",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001253741693850913",
+      "arrangement": "RODONAVES - 2026-11-26 08:45:27",
+      "itens": 2,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/4a4593358c"
+    },
+    "SAL-ORD-2611233eb3605d|124378": {
+      "data": "2026-11-30T12:42:50-03:00",
+      "sales_order": "SAL-ORD-2611233eb3605d",
+      "nf": "124378",
+      "carrier": "Mira",
+      "status_transportadora": "MERCADORIA PRE-ENTREGUE (MOBILE)",
+      "master_guide": "35261142418313000104550010001243781433622680",
+      "arrangement": "Mira Transportes - 2026-11-24 08:27:59",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/0352f8fa12"
     }
   },
-  "atualizado_em": "2026-11-30T12:04:03-03:00",
+  "atualizado_em": "2026-11-30T12:42:51-03:00",
   "problemas": {
     "SAL-ORD-261119c083eed6|124327": {
       "vezes": 25,
