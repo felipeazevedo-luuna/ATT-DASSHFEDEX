@@ -14000,9 +14000,53 @@
       "arrangement": "RODONAVES - 2026-11-30 10:49:27",
       "itens": 1,
       "task": "https://zecore.zebrands.mx/app/delivery-task/3bc6442aa1"
+    },
+    "SAL-ORD-2611205148b020|124316": {
+      "data": "2026-11-30T17:01:46-03:00",
+      "sales_order": "SAL-ORD-2611205148b020",
+      "nf": "124316",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001243161260619087",
+      "arrangement": "RODONAVES - 2026-11-23 08:10:28",
+      "itens": 4,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/b5a481a86d"
+    },
+    "SAL-ORD-26112378ffa47d|124678": {
+      "data": "2026-11-30T17:02:23-03:00",
+      "sales_order": "SAL-ORD-26112378ffa47d",
+      "nf": "124678",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001246781450524604",
+      "arrangement": "RODONAVES - 2026-11-25 13:08:50",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/419179008a"
+    },
+    "SAL-ORD-261124a15e3fe8|124891": {
+      "data": "2026-11-30T17:02:59-03:00",
+      "sales_order": "SAL-ORD-261124a15e3fe8",
+      "nf": "124891",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001248911531434861",
+      "arrangement": "RODONAVES - 2026-11-25 11:39:36",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/d8c1ac6d92"
+    },
+    "SAL-ORD-2611279f1bfe63|125695": {
+      "data": "2026-11-30T17:04:34-03:00",
+      "sales_order": "SAL-ORD-2611279f1bfe63",
+      "nf": "125695",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001256951777857745",
+      "arrangement": "RODONAVES - 2026-11-30 08:04:37",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/38ba9547ba"
     }
   },
-  "atualizado_em": "2026-11-30T16:27:19-03:00",
+  "atualizado_em": "2026-11-30T17:04:35-03:00",
   "problemas": {
     "SAL-ORD-2611198e9b611f|125034": {
       "vezes": 1,
@@ -14015,6 +14059,12 @@
       "ultima": "2026-11-30T16:26:42-03:00",
       "motivo": "Depois de salvar o botão não virou Submit — veja debug/",
       "avisado_em": "2026-11-30T16:26:42-03:00"
+    },
+    "SAL-ORD-261126442933ab|125603": {
+      "vezes": 1,
+      "ultima": "2026-11-30T17:03:57-03:00",
+      "motivo": "Locator.wait_for: Timeout 45000ms exceeded.\nCall log:\n  - waiting for locator(\"button[data-toggle='dropdown']:has-text('Create')\").first to be visible\n",
+      "avisado_em": "2026-11-30T17:03:57-03:00"
     }
   }
 }
