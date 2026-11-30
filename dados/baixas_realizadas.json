@@ -14143,21 +14143,48 @@
       "arrangement": "RODONAVES - 2026-11-30 10:49:27",
       "itens": 1,
       "task": "https://zecore.zebrands.mx/app/delivery-task/9bd4f379da"
+    },
+    "SAL-ORD-261125dc06958b|125490": {
+      "data": "2026-11-30T19:22:26-03:00",
+      "sales_order": "SAL-ORD-261125dc06958b",
+      "nf": "125490",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001254901694075688",
+      "arrangement": "RODONAVES - 2026-11-26 08:45:27",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/f4b6f522e2"
+    },
+    "SAL-ORD-261127dbd5c327|126106": {
+      "data": "2026-11-30T19:23:16-03:00",
+      "sales_order": "SAL-ORD-261127dbd5c327",
+      "nf": "126106",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001261061788147091",
+      "arrangement": "RODONAVES - 2026-11-30 10:49:27",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/aab20d8c92"
+    },
+    "SAL-ORD-261126442933ab|125603": {
+      "data": "2026-11-30T19:23:56-03:00",
+      "sales_order": "SAL-ORD-261126442933ab",
+      "nf": "125603",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001256031709613516",
+      "arrangement": "RODONAVES - 2026-11-27 13:08:21",
+      "itens": 3,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/95444f4757"
     }
   },
-  "atualizado_em": "2026-11-30T18:41:28-03:00",
+  "atualizado_em": "2026-11-30T19:23:57-03:00",
   "problemas": {
     "SAL-ORD-2611198e9b611f|125034": {
       "vezes": 1,
       "ultima": "2026-11-30T16:22:09-03:00",
       "motivo": "Confirmei o Submit mas não consegui verificar que foi aceito. Confira o documento antes de rodar de novo — veja debug/",
       "avisado_em": "2026-11-30T16:22:09-03:00"
-    },
-    "SAL-ORD-261126442933ab|125603": {
-      "vezes": 1,
-      "ultima": "2026-11-30T17:03:57-03:00",
-      "motivo": "Locator.wait_for: Timeout 45000ms exceeded.\nCall log:\n  - waiting for locator(\"button[data-toggle='dropdown']:has-text('Create')\").first to be visible\n",
-      "avisado_em": "2026-11-30T17:03:57-03:00"
     }
   }
 }
