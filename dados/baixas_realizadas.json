@@ -15975,9 +15975,20 @@
       "arrangement": "RODONAVES - 2026-12-01 08:13:26",
       "itens": 1,
       "task": "https://zecore.zebrands.mx/app/delivery-task/7bfad70e92"
+    },
+    "SAL-ORD-261120df57e733|124281": {
+      "data": "2026-12-02T19:41:59-03:00",
+      "sales_order": "SAL-ORD-261120df57e733",
+      "nf": "124281",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001242811260396757",
+      "arrangement": "RODONAVES - 2026-11-23 08:10:28",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/f8dae3fb11"
     }
   },
-  "atualizado_em": "2026-12-02T19:21:34-03:00",
+  "atualizado_em": "2026-12-02T19:41:59-03:00",
   "problemas": {
     "SAL-ORD-2611198e9b611f|125034": {
       "vezes": 1,
