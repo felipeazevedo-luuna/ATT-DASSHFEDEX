@@ -16935,9 +16935,89 @@
       "arrangement": "RODONAVES - 2026-12-02 08:33:59",
       "itens": 1,
       "task": "https://zecore.zebrands.mx/app/delivery-task/805d0871d9"
+    },
+    "SAL-ORD-261127224d1216|126306": {
+      "data": "2026-12-03T16:21:34-03:00",
+      "sales_order": "SAL-ORD-261127224d1216",
+      "nf": "126306",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001263061808070430",
+      "arrangement": "RODONAVES - 2026-11-30 16:27:13",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/afa05ce225"
+    },
+    "SAL-ORD-261128d2abe8c8|126700": {
+      "data": "2026-12-03T16:22:11-03:00",
+      "sales_order": "SAL-ORD-261128d2abe8c8",
+      "nf": "126700",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001267001865660095",
+      "arrangement": "RODONAVES - 2026-12-01 08:19:58",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/85497a5a08"
+    },
+    "SAL-ORD-2611278afc5deb|126685": {
+      "data": "2026-12-03T16:22:48-03:00",
+      "sales_order": "SAL-ORD-2611278afc5deb",
+      "nf": "126685",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001266851865624872",
+      "arrangement": "RODONAVES - 2026-12-01 08:19:58",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/1847809b41"
+    },
+    "SAL-ORD-261129e0a7f05d|127095": {
+      "data": "2026-12-03T16:23:25-03:00",
+      "sales_order": "SAL-ORD-261129e0a7f05d",
+      "nf": "127095",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001270951037437285",
+      "arrangement": "RODONAVES - 2026-12-01 08:13:26",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/e65665dfac"
+    },
+    "SAL-ORD-261201f034585e|127573": {
+      "data": "2026-12-03T16:24:01-03:00",
+      "sales_order": "SAL-ORD-261201f034585e",
+      "nf": "127573",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001275731126081277",
+      "arrangement": "RODONAVES - 2026-12-02 08:33:59",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/403a991e71"
+    },
+    "SAL-ORD-261129579469ef|127194": {
+      "data": "2026-12-03T16:24:41-03:00",
+      "sales_order": "SAL-ORD-261129579469ef",
+      "nf": "127194",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001271941037778650",
+      "arrangement": "RODONAVES - 2026-12-01 08:13:26",
+      "itens": 2,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/725bbad629"
+    },
+    "SAL-ORD-261018301f343c|122663": {
+      "data": "2026-12-03T16:24:47-03:00",
+      "sales_order": "SAL-ORD-261018301f343c",
+      "nf": "122663",
+      "carrier": "Rodonaves",
+      "origem": "ja_tinha_baixa"
+    },
+    "SAL-ORD-261127210b5187|125710": {
+      "data": "2026-12-03T16:24:52-03:00",
+      "sales_order": "SAL-ORD-261127210b5187",
+      "nf": "125710",
+      "carrier": "Rodonaves",
+      "origem": "ja_tinha_baixa"
     }
   },
-  "atualizado_em": "2026-12-03T15:30:04-03:00",
+  "atualizado_em": "2026-12-03T16:24:52-03:00",
   "problemas": {
     "SAL-ORD-2611198e9b611f|125034": {
       "vezes": 1,
@@ -16950,18 +17030,6 @@
       "ultima": "2026-12-02T16:22:33-03:00",
       "motivo": "Confirmei o Submit mas não consegui verificar que foi aceito. Confira o documento antes de rodar de novo — veja debug/",
       "avisado_em": "2026-12-02T16:22:33-03:00"
-    },
-    "SAL-ORD-261018301f343c|122663": {
-      "vezes": 7,
-      "ultima": "2026-12-03T14:07:05-03:00",
-      "motivo": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".grid-row[data-idx]\").first.locator(\".btn-open-row\").first\n    - locator resolved to <div class=\"btn-open-row\">…</div>\n  - a",
-      "avisado_em": "2026-12-02T17:01:59-03:00"
-    },
-    "SAL-ORD-261127210b5187|125710": {
-      "vezes": 1,
-      "ultima": "2026-12-03T14:02:03-03:00",
-      "motivo": "Confirmei o Submit mas não consegui verificar que foi aceito. Confira o documento antes de rodar de novo — veja debug/",
-      "avisado_em": "2026-12-03T14:02:03-03:00"
     }
   }
 }
