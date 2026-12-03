@@ -16059,9 +16059,53 @@
       "nf": "126203",
       "carrier": "Rodonaves",
       "origem": "ja_tinha_baixa"
+    },
+    "SAL-ORD-2611288913af29|126362": {
+      "data": "2026-12-03T09:41:26-03:00",
+      "sales_order": "SAL-ORD-2611288913af29",
+      "nf": "126362",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001263621865036961",
+      "arrangement": "RODONAVES - 2026-12-01 08:19:58",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/954b7307d6"
+    },
+    "SAL-ORD-261130f65a68f9|127547": {
+      "data": "2026-12-03T09:42:02-03:00",
+      "sales_order": "SAL-ORD-261130f65a68f9",
+      "nf": "127547",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001275471126054423",
+      "arrangement": "RODONAVES - 2026-12-02 08:33:59",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/69dccbdbc3"
+    },
+    "SAL-ORD-2611278520a8bf|126277": {
+      "data": "2026-12-03T09:42:45-03:00",
+      "sales_order": "SAL-ORD-2611278520a8bf",
+      "nf": "126277",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001262771805105344",
+      "arrangement": "RODONAVES - 2026-11-30 15:35:56",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/48ead4cc27"
+    },
+    "SAL-ORD-2611301a8ab551|127553": {
+      "data": "2026-12-03T09:43:21-03:00",
+      "sales_order": "SAL-ORD-2611301a8ab551",
+      "nf": "127553",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001275531126063365",
+      "arrangement": "RODONAVES - 2026-12-02 08:33:59",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/43cab5ff92"
     }
   },
-  "atualizado_em": "2026-12-03T09:21:30-03:00",
+  "atualizado_em": "2026-12-03T09:43:21-03:00",
   "problemas": {
     "SAL-ORD-2611198e9b611f|125034": {
       "vezes": 1,
