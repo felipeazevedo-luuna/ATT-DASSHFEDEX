@@ -16019,9 +16019,42 @@
       "arrangement": "RODONAVES - 2026-12-01 08:13:26",
       "itens": 1,
       "task": "https://zecore.zebrands.mx/app/delivery-task/12910f0b35"
+    },
+    "SAL-ORD-2611281e90878e|126689": {
+      "data": "2026-12-03T09:02:48-03:00",
+      "sales_order": "SAL-ORD-2611281e90878e",
+      "nf": "126689",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001266891865634400",
+      "arrangement": "RODONAVES - 2026-12-01 08:19:58",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/91fd26f1fa"
+    },
+    "SAL-ORD-26112785f6e11d|126742": {
+      "data": "2026-12-03T09:03:25-03:00",
+      "sales_order": "SAL-ORD-26112785f6e11d",
+      "nf": "126742",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001267421865735001",
+      "arrangement": "RODONAVES - 2026-12-01 08:19:58",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/280d5bbfa9"
+    },
+    "SAL-ORD-261129fba24a35|127096": {
+      "data": "2026-12-03T09:04:02-03:00",
+      "sales_order": "SAL-ORD-261129fba24a35",
+      "nf": "127096",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001270961037450700",
+      "arrangement": "RODONAVES - 2026-12-01 08:13:26",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/89ccedf91b"
     }
   },
-  "atualizado_em": "2026-12-03T07:02:41-03:00",
+  "atualizado_em": "2026-12-03T09:04:02-03:00",
   "problemas": {
     "SAL-ORD-2611198e9b611f|125034": {
       "vezes": 1,
@@ -16046,6 +16079,12 @@
       "ultima": "2026-12-03T07:02:06-03:00",
       "motivo": "Confirmei o Submit mas não consegui verificar que foi aceito. Confira o documento antes de rodar de novo — veja debug/",
       "avisado_em": "2026-12-03T07:02:06-03:00"
+    },
+    "SAL-ORD-2611186c3913ed|123888": {
+      "vezes": 1,
+      "ultima": "2026-12-03T09:02:11-03:00",
+      "motivo": "Confirmei o Submit mas não consegui verificar que foi aceito. Confira o documento antes de rodar de novo — veja debug/",
+      "avisado_em": "2026-12-03T09:02:11-03:00"
     }
   }
 }
