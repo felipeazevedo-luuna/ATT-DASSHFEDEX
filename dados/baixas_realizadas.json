@@ -16704,9 +16704,97 @@
       "arrangement": "RODONAVES - 2026-12-02 08:33:59",
       "itens": 3,
       "task": "https://zecore.zebrands.mx/app/delivery-task/6c2976c17f"
+    },
+    "SAL-ORD-26111626176f35|125377": {
+      "data": "2026-12-03T14:41:59-03:00",
+      "sales_order": "SAL-ORD-26111626176f35",
+      "nf": "125377",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001253771693855887",
+      "arrangement": "RODONAVES - 2026-11-26 08:45:27",
+      "itens": 2,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/4f95633106"
+    },
+    "SAL-ORD-261127b986e1b6|125696": {
+      "data": "2026-12-03T14:42:38-03:00",
+      "sales_order": "SAL-ORD-261127b986e1b6",
+      "nf": "125696",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001256961777858099",
+      "arrangement": "RODONAVES - 2026-11-30 08:04:37",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/cdc96c09bd"
+    },
+    "SAL-ORD-261127ec1014fc|126743": {
+      "data": "2026-12-03T14:43:17-03:00",
+      "sales_order": "SAL-ORD-261127ec1014fc",
+      "nf": "126743",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001267431865739098",
+      "arrangement": "RODONAVES - 2026-12-01 08:19:58",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/c1a579ad20"
+    },
+    "SAL-ORD-2611289568d44a|126764": {
+      "data": "2026-12-03T14:43:49-03:00",
+      "sales_order": "SAL-ORD-2611289568d44a",
+      "nf": "126764",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001267641870783512",
+      "arrangement": "RODONAVES - 2026-12-01 09:55:50",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/41adb25b57"
+    },
+    "SAL-ORD-261127f0cfc4fc|125713": {
+      "data": "2026-12-03T14:44:25-03:00",
+      "sales_order": "SAL-ORD-261127f0cfc4fc",
+      "nf": "125713",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001257131777900942",
+      "arrangement": "RODONAVES - 2026-11-30 08:04:37",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/1602267e34"
+    },
+    "SAL-ORD-2611274d5b55b6|126735": {
+      "data": "2026-12-03T14:45:01-03:00",
+      "sales_order": "SAL-ORD-2611274d5b55b6",
+      "nf": "126735",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001267351865720255",
+      "arrangement": "RODONAVES - 2026-12-01 08:19:58",
+      "itens": 2,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/3790d709bf"
+    },
+    "SAL-ORD-261129ca86d44f|127191": {
+      "data": "2026-12-03T14:45:38-03:00",
+      "sales_order": "SAL-ORD-261129ca86d44f",
+      "nf": "127191",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001271911037771149",
+      "arrangement": "RODONAVES - 2026-12-01 08:13:26",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/3085bece34"
+    },
+    "SAL-ORD-261125cdf9479b|125684": {
+      "data": "2026-12-03T14:46:14-03:00",
+      "sales_order": "SAL-ORD-261125cdf9479b",
+      "nf": "125684",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001256841777830789",
+      "arrangement": "RODONAVES - 2026-11-30 08:04:37",
+      "itens": 3,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/d547e691f9"
     }
   },
-  "atualizado_em": "2026-12-03T14:07:05-03:00",
+  "atualizado_em": "2026-12-03T14:46:14-03:00",
   "problemas": {
     "SAL-ORD-2611198e9b611f|125034": {
       "vezes": 1,
