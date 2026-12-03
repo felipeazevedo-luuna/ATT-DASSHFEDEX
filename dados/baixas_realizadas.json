@@ -15986,9 +15986,20 @@
       "arrangement": "RODONAVES - 2026-11-23 08:10:28",
       "itens": 1,
       "task": "https://zecore.zebrands.mx/app/delivery-task/f8dae3fb11"
+    },
+    "SAL-ORD-26112540367efa|125489": {
+      "data": "2026-12-02T21:21:46-03:00",
+      "sales_order": "SAL-ORD-26112540367efa",
+      "nf": "125489",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001254891694075270",
+      "arrangement": "RODONAVES - 2026-11-26 08:45:27",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/29fef347ee"
     }
   },
-  "atualizado_em": "2026-12-02T19:41:59-03:00",
+  "atualizado_em": "2026-12-02T21:21:46-03:00",
   "problemas": {
     "SAL-ORD-2611198e9b611f|125034": {
       "vezes": 1,
@@ -16007,12 +16018,6 @@
       "ultima": "2026-12-02T19:21:34-03:00",
       "motivo": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".grid-row[data-idx]\").first.locator(\".btn-open-row\").first\n    - locator resolved to <div class=\"btn-open-row\">…</div>\n  - a",
       "avisado_em": "2026-12-02T17:01:59-03:00"
-    },
-    "SAL-ORD-26112540367efa|125489": {
-      "vezes": 1,
-      "ultima": "2026-12-02T19:02:13-03:00",
-      "motivo": "Depois de salvar o botão não virou Submit — veja debug/",
-      "avisado_em": "2026-12-02T19:02:13-03:00"
     }
   }
 }
