@@ -17363,9 +17363,16 @@
       "arrangement": "RODONAVES - 2026-12-01 08:19:58",
       "itens": 1,
       "task": "https://zecore.zebrands.mx/app/delivery-task/f9ed72089f"
+    },
+    "SAL-ORD-2611132bb88615|122963": {
+      "data": "2026-12-03T22:22:05-03:00",
+      "sales_order": "SAL-ORD-2611132bb88615",
+      "nf": "122963",
+      "carrier": "Rodonaves",
+      "origem": "ja_tinha_baixa"
     }
   },
-  "atualizado_em": "2026-12-03T21:42:11-03:00",
+  "atualizado_em": "2026-12-03T22:22:40-03:00",
   "problemas": {
     "SAL-ORD-2611198e9b611f|125034": {
       "vezes": 1,
@@ -17380,16 +17387,10 @@
       "avisado_em": "2026-12-02T16:22:33-03:00"
     },
     "SAL-ORD-261119ad455d6c|124305": {
-      "vezes": 2,
-      "ultima": "2026-12-03T20:02:07-03:00",
+      "vezes": 3,
+      "ultima": "2026-12-03T22:22:40-03:00",
       "motivo": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".grid-row[data-idx]\").first.locator(\".btn-open-row\").first\n    - locator resolved to <div class=\"btn-open-row\">…</div>\n  - a",
       "avisado_em": "2026-12-03T17:46:25-03:00"
-    },
-    "SAL-ORD-2611132bb88615|122963": {
-      "vezes": 1,
-      "ultima": "2026-12-03T20:21:49-03:00",
-      "motivo": "Confirmei o Submit mas não consegui verificar que foi aceito. Confira o documento antes de rodar de novo — veja debug/",
-      "avisado_em": "2026-12-03T20:21:49-03:00"
     }
   }
 }
