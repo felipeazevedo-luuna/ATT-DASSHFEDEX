@@ -18233,7 +18233,7 @@
       "task": "https://zecore.zebrands.mx/app/delivery-task/e215cd4fc7"
     }
   },
-  "atualizado_em": "2026-12-04T22:42:01-03:00",
+  "atualizado_em": "2026-12-05T09:41:49-03:00",
   "problemas": {
     "SAL-ORD-2611198e9b611f|125034": {
       "vezes": 1,
@@ -18246,6 +18246,12 @@
       "ultima": "2026-12-02T16:22:33-03:00",
       "motivo": "Confirmei o Submit mas não consegui verificar que foi aceito. Confira o documento antes de rodar de novo — veja debug/",
       "avisado_em": "2026-12-02T16:22:33-03:00"
+    },
+    "SAL-ORD-2611306d5ec902|127537": {
+      "vezes": 1,
+      "ultima": "2026-12-05T09:41:49-03:00",
+      "motivo": "Confirmei o Submit mas não consegui verificar que foi aceito. Confira o documento antes de rodar de novo — veja debug/",
+      "avisado_em": "2026-12-05T09:41:49-03:00"
     }
   }
 }
