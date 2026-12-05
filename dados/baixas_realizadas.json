@@ -18381,9 +18381,16 @@
       "arrangement": "RODONAVES - 2026-12-02 08:33:59",
       "itens": 2,
       "task": "https://zecore.zebrands.mx/app/delivery-task/c3cc8fdc7b"
+    },
+    "SAL-ORD-26112879da29c3|126739": {
+      "data": "2026-12-05T15:41:03-03:00",
+      "sales_order": "SAL-ORD-26112879da29c3",
+      "nf": "126739",
+      "carrier": "Rodonaves",
+      "origem": "ja_tinha_baixa"
     }
   },
-  "atualizado_em": "2026-12-05T14:43:23-03:00",
+  "atualizado_em": "2026-12-05T15:41:03-03:00",
   "problemas": {
     "SAL-ORD-2611198e9b611f|125034": {
       "vezes": 1,
@@ -18396,12 +18403,6 @@
       "ultima": "2026-12-02T16:22:33-03:00",
       "motivo": "Confirmei o Submit mas não consegui verificar que foi aceito. Confira o documento antes de rodar de novo — veja debug/",
       "avisado_em": "2026-12-02T16:22:33-03:00"
-    },
-    "SAL-ORD-26112879da29c3|126739": {
-      "vezes": 1,
-      "ultima": "2026-12-05T13:21:49-03:00",
-      "motivo": "Confirmei o Submit mas não consegui verificar que foi aceito. Confira o documento antes de rodar de novo — veja debug/",
-      "avisado_em": "2026-12-05T13:21:49-03:00"
     }
   }
 }
