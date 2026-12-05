@@ -18388,9 +18388,16 @@
       "nf": "126739",
       "carrier": "Rodonaves",
       "origem": "ja_tinha_baixa"
+    },
+    "SAL-ORD-261124c84604a3|125021": {
+      "data": "2026-12-05T19:21:11-03:00",
+      "sales_order": "SAL-ORD-261124c84604a3",
+      "nf": "125021",
+      "carrier": "Rodonaves",
+      "origem": "ja_tinha_baixa"
     }
   },
-  "atualizado_em": "2026-12-05T17:02:01-03:00",
+  "atualizado_em": "2026-12-05T19:21:11-03:00",
   "problemas": {
     "SAL-ORD-2611198e9b611f|125034": {
       "vezes": 1,
@@ -18403,12 +18410,6 @@
       "ultima": "2026-12-02T16:22:33-03:00",
       "motivo": "Confirmei o Submit mas não consegui verificar que foi aceito. Confira o documento antes de rodar de novo — veja debug/",
       "avisado_em": "2026-12-02T16:22:33-03:00"
-    },
-    "SAL-ORD-261124c84604a3|125021": {
-      "vezes": 1,
-      "ultima": "2026-12-05T17:02:01-03:00",
-      "motivo": "Confirmei o Submit mas não consegui verificar que foi aceito. Confira o documento antes de rodar de novo — veja debug/",
-      "avisado_em": "2026-12-05T17:02:01-03:00"
     }
   }
 }
