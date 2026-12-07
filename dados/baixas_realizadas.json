@@ -18402,9 +18402,53 @@
       "nf": "128046",
       "carrier": "Rodonaves",
       "origem": "ja_tinha_baixa"
+    },
+    "SAL-ORD-2611189a6eecef|123870": {
+      "data": "2026-12-07T09:03:06-03:00",
+      "sales_order": "SAL-ORD-2611189a6eecef",
+      "nf": "123870",
+      "carrier": "Mira",
+      "status_transportadora": "MERCADORIA ENTREGUE",
+      "master_guide": "35261142418313000104550010001238701087696205",
+      "arrangement": "Mira Transportes - 2026-11-19 08:23:31",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/bb25ef3fd8"
+    },
+    "SAL-ORD-2611131209ded2|122627": {
+      "data": "2026-12-07T09:03:42-03:00",
+      "sales_order": "SAL-ORD-2611131209ded2",
+      "nf": "122627",
+      "carrier": "Mira",
+      "status_transportadora": "MERCADORIA ENTREGUE",
+      "master_guide": "35261142418313000104550010001226271570183695",
+      "arrangement": "Mira Transportes - 2026-11-16 08:36:14",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/34fb0d8a17"
+    },
+    "SAL-ORD-261119810509b2|124066": {
+      "data": "2026-12-07T09:04:19-03:00",
+      "sales_order": "SAL-ORD-261119810509b2",
+      "nf": "124066",
+      "carrier": "Mira",
+      "status_transportadora": "MERCADORIA ENTREGUE",
+      "master_guide": "35261142418313000104550010001240661259508892",
+      "arrangement": "Mira Transportes - 2026-11-23 08:08:05",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/cfcd18c705"
+    },
+    "SAL-ORD-2611248a0d70a9|125012": {
+      "data": "2026-12-07T09:04:55-03:00",
+      "sales_order": "SAL-ORD-2611248a0d70a9",
+      "nf": "125012",
+      "carrier": "Mira",
+      "status_transportadora": "MERCADORIA ENTREGUE",
+      "master_guide": "35261142418313000104550010001250121606035036",
+      "arrangement": "Mira Transportes - 2026-11-25 08:22:10",
+      "itens": 2,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/a20925d791"
     }
   },
-  "atualizado_em": "2026-12-06T14:01:13-03:00",
+  "atualizado_em": "2026-12-07T09:04:55-03:00",
   "problemas": {
     "SAL-ORD-2611198e9b611f|125034": {
       "vezes": 1,
@@ -18417,6 +18461,12 @@
       "ultima": "2026-12-02T16:22:33-03:00",
       "motivo": "Confirmei o Submit mas não consegui verificar que foi aceito. Confira o documento antes de rodar de novo — veja debug/",
       "avisado_em": "2026-12-02T16:22:33-03:00"
+    },
+    "SAL-ORD-26110501f6d39c|120817": {
+      "vezes": 1,
+      "ultima": "2026-12-07T09:02:30-03:00",
+      "motivo": "Confirmei o Submit mas não consegui verificar que foi aceito. Confira o documento antes de rodar de novo — veja debug/",
+      "avisado_em": "2026-12-07T09:02:30-03:00"
     }
   }
 }
