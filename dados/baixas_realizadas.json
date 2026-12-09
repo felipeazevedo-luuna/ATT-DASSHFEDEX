@@ -20087,8 +20087,52 @@
       "arrangement": "RODONAVES - 2026-12-07 08:44:22",
       "itens": 1,
       "task": "https://zecore.zebrands.mx/app/delivery-task/964bf6c800"
+    },
+    "SAL-ORD-261128aac2493d|127542": {
+      "data": "2026-12-09T17:42:01-03:00",
+      "sales_order": "SAL-ORD-261128aac2493d",
+      "nf": "127542",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001275421126048265",
+      "arrangement": "RODONAVES - 2026-12-02 08:33:59",
+      "itens": 7,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/f2ff0b6e1e"
+    },
+    "SAL-ORD-261127d1da6504|126731": {
+      "data": "2026-12-09T17:42:38-03:00",
+      "sales_order": "SAL-ORD-261127d1da6504",
+      "nf": "126731",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001267311865713470",
+      "arrangement": "RODONAVES - 2026-12-01 08:19:58",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/f4e47fd18f"
+    },
+    "SAL-ORD-261130e8bf1f53|127387": {
+      "data": "2026-12-09T17:43:10-03:00",
+      "sales_order": "SAL-ORD-261130e8bf1f53",
+      "nf": "127387",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001273871060284796",
+      "arrangement": "RODONAVES - 2026-12-01 14:23:38",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/5089f81220"
+    },
+    "SAL-ORD-2612045a1ce669|128982": {
+      "data": "2026-12-09T17:43:47-03:00",
+      "sales_order": "SAL-ORD-2612045a1ce669",
+      "nf": "128982",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001289821645502520",
+      "arrangement": "RODONAVES - 2026-12-07 08:44:22",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/78faedf6e0"
     }
   },
-  "atualizado_em": "2026-12-09T17:02:27-03:00",
+  "atualizado_em": "2026-12-09T17:43:47-03:00",
   "problemas": {}
 }
