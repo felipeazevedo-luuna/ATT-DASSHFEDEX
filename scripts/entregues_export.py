@@ -424,6 +424,12 @@ def baixar_visual(page, qs):
         passar_mouse(b)
         # 1º: o botão de menu do visual pelo identificador, se existir
         candidatos = []
+        # Dez/2026: o QuickSight passou a desenhar a barra de ícones do visual num
+        # contêiner flutuante (#visual_controls_floating_container), FORA do
+        # grid-block. Procura o ⋮ na página toda pelo título do visual no aria-label.
+        flutuante = page.locator(f"[data-automation-id='analysis_visual_dropdown_menu_button'][aria-label*='{TITULO_VISUAL}']")
+        for k in range(flutuante.count()):
+            candidatos.append((99999, flutuante.nth(k)))
         direto = b.locator("[data-automation-id='analysis_visual_dropdown_menu_button'], button[aria-label*='Menu'], button[aria-label*='menu'], button[aria-label*='opções' i], button[aria-label*='options' i]")
         for k in range(direto.count()):
             candidatos.append((99999, direto.nth(k)))
