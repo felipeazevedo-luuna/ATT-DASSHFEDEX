@@ -164,10 +164,32 @@ def fechar_popups(page):
 _X_FECHAR = "M18 6L6 18M6 6L18 18"
 
 
+def _na_tela(page, el):
+    """Fechado, o painel continua no HTML, só que empurrado para fora da tela
+    (transform: translateX(101%)). O is_visible() do Playwright ignora isso e
+    diz que está visível; por isso confere se a caixa cai dentro da largura da tela."""
+    try:
+        caixa = el.bounding_box(timeout=500)
+    except Exception:
+        return False
+    if not caixa or caixa["width"] <= 0 or caixa["height"] <= 0:
+        return False
+    largura = (page.viewport_size or {}).get("width", 1600)
+    return caixa["x"] < largura - 2 and caixa["x"] + caixa["width"] > 2
+
+
 def _painel_assistente_aberto(page):
     """O painel tem textos que só existem nele. Não dá pra confiar no
     data-testid "chat-experience-…": é um espaçador de altura zero, que
-    conta como invisível mesmo com o painel aberto."""
+    conta como invisível mesmo com o painel aberto. O contêiner externo
+    (ce-chat-panel-web-with-panel-groups) é fixo, do tamanho da tela: se ele
+    existe, a posição dele decide se o painel está aberto."""
+    try:
+        cont = page.locator("[data-testid='ce-chat-panel-web-with-panel-groups']")
+        if cont.count() > 0:
+            return any(_na_tela(page, cont.nth(i)) for i in range(min(cont.count(), 3)))
+    except Exception:
+        pass
     sinais = [
         page.get_by_text("My Assistant", exact=False),
         page.get_by_placeholder("Faça uma pergunta", exact=False),
@@ -179,7 +201,7 @@ def _painel_assistente_aberto(page):
     for s in sinais:
         try:
             for i in range(min(s.count(), 3)):
-                if s.nth(i).is_visible(timeout=300):
+                if s.nth(i).is_visible(timeout=300) and _na_tela(page, s.nth(i)):
                     return True
         except Exception:
             continue
