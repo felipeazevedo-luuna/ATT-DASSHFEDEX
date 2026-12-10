@@ -20587,11 +20587,11 @@
       "task": "https://zecore.zebrands.mx/app/delivery-task/13dfc28b7a"
     }
   },
-  "atualizado_em": "2026-12-10T16:01:49-03:00",
+  "atualizado_em": "2026-12-10T16:21:38-03:00",
   "problemas": {
     "SAL-ORD-26112808c8d002|128085": {
-      "vezes": 7,
-      "ultima": "2026-12-10T14:04:13-03:00",
+      "vezes": 8,
+      "ultima": "2026-12-10T16:21:38-03:00",
       "motivo": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".grid-row[data-idx]\").first.locator(\".btn-open-row\").first\n    - locator resolved to <div class=\"btn-open-row\">…</div>\n  - a",
       "avisado_em": "2026-12-09T19:02:08-03:00"
     }
