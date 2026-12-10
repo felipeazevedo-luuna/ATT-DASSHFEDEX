@@ -20534,21 +20534,55 @@
       "arrangement": "RODONAVES - 2026-12-09 05:04:35",
       "itens": 1,
       "task": "https://zecore.zebrands.mx/app/delivery-task/b0ac2ab1be"
+    },
+    "SAL-ORD-2612079073ec41|129003": {
+      "data": "2026-12-10T15:28:49-03:00",
+      "sales_order": "SAL-ORD-2612079073ec41",
+      "nf": "129003",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001290031645605630",
+      "arrangement": "RODONAVES - 2026-12-07 08:44:22",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/664e031ccb"
+    },
+    "SAL-ORD-261204886cd49d|128968": {
+      "data": "2026-12-10T15:29:25-03:00",
+      "sales_order": "SAL-ORD-261204886cd49d",
+      "nf": "128968",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001289681645454658",
+      "arrangement": "RODONAVES - 2026-12-07 08:44:22",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/8af5fe37f0"
+    },
+    "SAL-ORD-26120104fffdba|127403": {
+      "data": "2026-12-10T15:30:02-03:00",
+      "sales_order": "SAL-ORD-26120104fffdba",
+      "nf": "127403",
+      "carrier": "Mira",
+      "status_transportadora": "MERCADORIA PRE-ENTREGUE (MOBILE)",
+      "master_guide": "35261242418313000104550010001274031125162583",
+      "arrangement": "Mira Transportes - 2026-12-02 08:34:50",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/5b5e11fdfa"
+    },
+    "SAL-ORD-261116b1d7cfb9|128518": {
+      "data": "2026-12-10T15:30:07-03:00",
+      "sales_order": "SAL-ORD-261116b1d7cfb9",
+      "nf": "128518",
+      "carrier": "Rodonaves",
+      "origem": "ja_tinha_baixa"
     }
   },
-  "atualizado_em": "2026-12-10T14:45:58-03:00",
+  "atualizado_em": "2026-12-10T15:30:07-03:00",
   "problemas": {
     "SAL-ORD-26112808c8d002|128085": {
       "vezes": 7,
       "ultima": "2026-12-10T14:04:13-03:00",
       "motivo": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".grid-row[data-idx]\").first.locator(\".btn-open-row\").first\n    - locator resolved to <div class=\"btn-open-row\">…</div>\n  - a",
       "avisado_em": "2026-12-09T19:02:08-03:00"
-    },
-    "SAL-ORD-261116b1d7cfb9|128518": {
-      "vezes": 1,
-      "ultima": "2026-12-10T13:24:00-03:00",
-      "motivo": "Locator.wait_for: Timeout 45000ms exceeded.\nCall log:\n  - waiting for locator(\"button[data-toggle='dropdown']:has-text('Create')\").first to be visible\n",
-      "avisado_em": "2026-12-10T13:24:00-03:00"
     }
   }
 }
