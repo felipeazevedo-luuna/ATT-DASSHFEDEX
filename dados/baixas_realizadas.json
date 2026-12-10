@@ -20186,21 +20186,66 @@
       "arrangement": "RODONAVES - 2026-12-09 05:04:35",
       "itens": 1,
       "task": "https://zecore.zebrands.mx/app/delivery-task/73846c839d"
+    },
+    "SAL-ORD-26120114dd6fa4|127588": {
+      "data": "2026-12-10T11:01:46-03:00",
+      "sales_order": "SAL-ORD-26120114dd6fa4",
+      "nf": "127588",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001275881126099675",
+      "arrangement": "RODONAVES - 2026-12-02 08:33:59",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/b05518619c"
+    },
+    "SAL-ORD-26120195d9c164|128511": {
+      "data": "2026-12-10T11:02:22-03:00",
+      "sales_order": "SAL-ORD-26120195d9c164",
+      "nf": "128511",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001285111383194439",
+      "arrangement": "RODONAVES - 2026-12-04 08:04:13",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/66f3d6318d"
+    },
+    "SAL-ORD-26120401c98ea3|128997": {
+      "data": "2026-12-10T11:02:59-03:00",
+      "sales_order": "SAL-ORD-26120401c98ea3",
+      "nf": "128997",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001289971645535722",
+      "arrangement": "RODONAVES - 2026-12-07 08:44:22",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/a352f41a2b"
+    },
+    "SAL-ORD-261206c7366e61|129021": {
+      "data": "2026-12-10T11:03:36-03:00",
+      "sales_order": "SAL-ORD-261206c7366e61",
+      "nf": "129021",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001290211654247987",
+      "arrangement": "RODONAVES - 2026-12-07 08:30:50",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/1840b0a8b0"
+    },
+    "FREE-SAL-ORD-26111876142d6c|123863": {
+      "data": "2026-12-10T11:03:41-03:00",
+      "sales_order": "FREE-SAL-ORD-26111876142d6c",
+      "nf": "123863",
+      "carrier": "Mira",
+      "origem": "ja_tinha_baixa"
     }
   },
-  "atualizado_em": "2026-12-10T10:21:33-03:00",
+  "atualizado_em": "2026-12-10T11:03:41-03:00",
   "problemas": {
     "SAL-ORD-26112808c8d002|128085": {
       "vezes": 5,
       "ultima": "2026-12-10T09:21:30-03:00",
       "motivo": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".grid-row[data-idx]\").first.locator(\".btn-open-row\").first\n    - locator resolved to <div class=\"btn-open-row\">…</div>\n  - a",
       "avisado_em": "2026-12-09T19:02:08-03:00"
-    },
-    "FREE-SAL-ORD-26111876142d6c|123863": {
-      "vezes": 1,
-      "ultima": "2026-12-10T08:41:54-03:00",
-      "motivo": "Confirmei o Submit mas não consegui verificar que foi aceito. Confira o documento antes de rodar de novo — veja debug/",
-      "avisado_em": "2026-12-10T08:41:54-03:00"
     }
   }
 }
