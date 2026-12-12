@@ -21369,15 +21369,37 @@
       "arrangement": "RODONAVES - 2026-11-23 08:10:28",
       "itens": 1,
       "task": "https://zecore.zebrands.mx/app/delivery-task/958c2440e3"
+    },
+    "SAL-ORD-261130191b39ed|127571": {
+      "data": "2026-12-12T11:41:32-03:00",
+      "sales_order": "SAL-ORD-261130191b39ed",
+      "nf": "127571",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001275711126079987",
+      "arrangement": "RODONAVES - 2026-12-02 08:33:59",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/08f2eafcb5"
+    },
+    "SAL-ORD-261206953ad7af|129011": {
+      "data": "2026-12-12T11:42:08-03:00",
+      "sales_order": "SAL-ORD-261206953ad7af",
+      "nf": "129011",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001290111645619978",
+      "arrangement": "RODONAVES - 2026-12-07 08:44:22",
+      "itens": 2,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/7cd46e8cf4"
+    },
+    "SAL-ORD-2612097f19474f|129626": {
+      "data": "2026-12-12T11:42:14-03:00",
+      "sales_order": "SAL-ORD-2612097f19474f",
+      "nf": "129626",
+      "carrier": "Rodonaves",
+      "origem": "ja_tinha_baixa"
     }
   },
-  "atualizado_em": "2026-12-12T11:02:27-03:00",
-  "problemas": {
-    "SAL-ORD-2612097f19474f|129626": {
-      "vezes": 1,
-      "ultima": "2026-12-12T09:21:48-03:00",
-      "motivo": "Confirmei o Submit mas não consegui verificar que foi aceito. Confira o documento antes de rodar de novo — veja debug/",
-      "avisado_em": "2026-12-12T09:21:48-03:00"
-    }
-  }
+  "atualizado_em": "2026-12-12T11:42:14-03:00",
+  "problemas": {}
 }
