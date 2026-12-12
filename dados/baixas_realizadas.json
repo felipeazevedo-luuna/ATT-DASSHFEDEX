@@ -21349,13 +21349,19 @@
       "task": "https://zecore.zebrands.mx/app/delivery-task/98a427c37d"
     }
   },
-  "atualizado_em": "2026-12-12T08:42:53-03:00",
+  "atualizado_em": "2026-12-12T09:21:48-03:00",
   "problemas": {
     "SAL-ORD-2611190dd9e858|124289": {
       "vezes": 1,
       "ultima": "2026-12-12T08:42:53-03:00",
       "motivo": "Depois de salvar o botão não virou Submit — veja debug/",
       "avisado_em": "2026-12-12T08:42:53-03:00"
+    },
+    "SAL-ORD-2612097f19474f|129626": {
+      "vezes": 1,
+      "ultima": "2026-12-12T09:21:48-03:00",
+      "motivo": "Confirmei o Submit mas não consegui verificar que foi aceito. Confira o documento antes de rodar de novo — veja debug/",
+      "avisado_em": "2026-12-12T09:21:48-03:00"
     }
   }
 }
