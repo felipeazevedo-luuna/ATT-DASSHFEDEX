@@ -21349,6 +21349,13 @@
       "task": "https://zecore.zebrands.mx/app/delivery-task/98a427c37d"
     }
   },
-  "atualizado_em": "2026-12-11T20:42:39-03:00",
-  "problemas": {}
+  "atualizado_em": "2026-12-12T08:42:53-03:00",
+  "problemas": {
+    "SAL-ORD-2611190dd9e858|124289": {
+      "vezes": 1,
+      "ultima": "2026-12-12T08:42:53-03:00",
+      "motivo": "Depois de salvar o botão não virou Submit — veja debug/",
+      "avisado_em": "2026-12-12T08:42:53-03:00"
+    }
+  }
 }
