@@ -21471,15 +21471,48 @@
       "arrangement": "Mira Transportes - 2026-11-17 08:32:09",
       "itens": 1,
       "task": "https://zecore.zebrands.mx/app/delivery-task/7b52e5592b"
+    },
+    "SAL-ORD-26111878d95df2|123864": {
+      "data": "2026-12-14T11:21:35-03:00",
+      "sales_order": "SAL-ORD-26111878d95df2",
+      "nf": "123864",
+      "carrier": "Mira",
+      "status_transportadora": "MERCADORIA ENTREGUE",
+      "master_guide": "35261142418313000104550010001238641087657776",
+      "arrangement": "Mira Transportes - 2026-11-19 08:23:31",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/a1f079a632"
+    },
+    "SAL-ORD-2611212a90caa7|124382": {
+      "data": "2026-12-14T11:22:11-03:00",
+      "sales_order": "SAL-ORD-2611212a90caa7",
+      "nf": "124382",
+      "carrier": "Mira",
+      "status_transportadora": "MERCADORIA ENTREGUE",
+      "master_guide": "35261142418313000104550010001243821433627855",
+      "arrangement": "Mira Transportes - 2026-11-24 08:27:59",
+      "itens": 2,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/135bd5b45f"
+    },
+    "SAL-ORD-261120b2173cce|124069": {
+      "data": "2026-12-14T11:22:48-03:00",
+      "sales_order": "SAL-ORD-261120b2173cce",
+      "nf": "124069",
+      "carrier": "Mira",
+      "status_transportadora": "MERCADORIA ENTREGUE",
+      "master_guide": "35261142418313000104550010001240691259512930",
+      "arrangement": "Mira Transportes - 2026-11-23 08:08:05",
+      "itens": 2,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/d1fc847ec0"
+    },
+    "SAL-ORD-2612090f0d7723|129628": {
+      "data": "2026-12-14T11:22:53-03:00",
+      "sales_order": "SAL-ORD-2612090f0d7723",
+      "nf": "129628",
+      "carrier": "Rodonaves",
+      "origem": "ja_tinha_baixa"
     }
   },
-  "atualizado_em": "2026-12-14T09:23:14-03:00",
-  "problemas": {
-    "SAL-ORD-2612090f0d7723|129628": {
-      "vezes": 1,
-      "ultima": "2026-12-14T09:02:09-03:00",
-      "motivo": "Confirmei o Submit mas não consegui verificar que foi aceito. Confira o documento antes de rodar de novo — veja debug/",
-      "avisado_em": "2026-12-14T09:02:09-03:00"
-    }
-  }
+  "atualizado_em": "2026-12-14T11:22:53-03:00",
+  "problemas": {}
 }
