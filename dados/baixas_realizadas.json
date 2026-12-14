@@ -21429,6 +21429,13 @@
       "origem": "ja_tinha_baixa"
     }
   },
-  "atualizado_em": "2026-12-12T18:01:12-03:00",
-  "problemas": {}
+  "atualizado_em": "2026-12-14T09:02:09-03:00",
+  "problemas": {
+    "SAL-ORD-2612090f0d7723|129628": {
+      "vezes": 1,
+      "ultima": "2026-12-14T09:02:09-03:00",
+      "motivo": "Confirmei o Submit mas não consegui verificar que foi aceito. Confira o documento antes de rodar de novo — veja debug/",
+      "avisado_em": "2026-12-14T09:02:09-03:00"
+    }
+  }
 }
