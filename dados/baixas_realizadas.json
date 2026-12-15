@@ -21903,9 +21903,42 @@
       "arrangement": "Mira Transportes - 2026-12-01 08:14:15",
       "itens": 1,
       "task": "https://zecore.zebrands.mx/app/delivery-task/9acab1d02b"
+    },
+    "SAL-ORD-261204af292ee1|128960": {
+      "data": "2026-12-15T11:41:39-03:00",
+      "sales_order": "SAL-ORD-261204af292ee1",
+      "nf": "128960",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001289601645432877",
+      "arrangement": "RODONAVES - 2026-12-07 08:44:22",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/5229f3815c"
+    },
+    "SAL-ORD-2612122ca2dc97|130147": {
+      "data": "2026-12-15T11:42:20-03:00",
+      "sales_order": "SAL-ORD-2612122ca2dc97",
+      "nf": "130147",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001301471246007716",
+      "arrangement": "RODONAVES - 2026-12-14 04:50:55",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/c39b508af3"
+    },
+    "SAL-ORD-261213e57d1c65|130153": {
+      "data": "2026-12-15T11:42:57-03:00",
+      "sales_order": "SAL-ORD-261213e57d1c65",
+      "nf": "130153",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001301531246018677",
+      "arrangement": "RODONAVES - 2026-12-14 04:50:55",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/0d602d58dc"
     }
   },
-  "atualizado_em": "2026-12-15T11:22:26-03:00",
+  "atualizado_em": "2026-12-15T11:42:58-03:00",
   "problemas": {
     "SAL-ORD-261125129e3153|126376": {
       "vezes": 1,
