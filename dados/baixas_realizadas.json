@@ -22945,8 +22945,52 @@
       "arrangement": "RODONAVES - 2026-12-14 04:50:55",
       "itens": 1,
       "task": "https://zecore.zebrands.mx/app/delivery-task/299b2ed557"
+    },
+    "SAL-ORD-2611111bf6f9f7|122271": {
+      "data": "2026-12-17T15:42:10-03:00",
+      "sales_order": "SAL-ORD-2611111bf6f9f7",
+      "nf": "122271",
+      "carrier": "Mira",
+      "status_transportadora": "MERCADORIA ENTREGUE",
+      "master_guide": "35261142418313000104550010001222711483605342",
+      "arrangement": "Mira Transportes - 2026-11-13 08:37:50",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/af8cb78eef"
+    },
+    "SAL-ORD-261128815a7a7e|126806": {
+      "data": "2026-12-17T15:42:42-03:00",
+      "sales_order": "SAL-ORD-261128815a7a7e",
+      "nf": "126806",
+      "carrier": "Mira",
+      "status_transportadora": "MERCADORIA PRE-ENTREGUE (MOBILE)",
+      "master_guide": "35261142418313000104550010001268061875147160",
+      "arrangement": "Mira Transportes - 2026-12-01 11:05:44",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/12ecd494ff"
+    },
+    "SAL-ORD-261209ffa0ebb7|129627": {
+      "data": "2026-12-17T15:43:18-03:00",
+      "sales_order": "SAL-ORD-261209ffa0ebb7",
+      "nf": "129627",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001296271901187191",
+      "arrangement": "RODONAVES - 2026-12-10 05:00:31",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/1957606819"
+    },
+    "SAL-ORD-261209f0ae7154|129622": {
+      "data": "2026-12-17T15:43:54-03:00",
+      "sales_order": "SAL-ORD-261209f0ae7154",
+      "nf": "129622",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001296221901160610",
+      "arrangement": "RODONAVES - 2026-12-10 05:00:31",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/43b68e5ce7"
     }
   },
-  "atualizado_em": "2026-12-17T14:42:53-03:00",
+  "atualizado_em": "2026-12-17T15:43:55-03:00",
   "problemas": {}
 }
