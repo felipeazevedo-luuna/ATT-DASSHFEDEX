@@ -23055,8 +23055,59 @@
       "arrangement": "Mira Transportes - 2026-12-01 08:36:56",
       "itens": 1,
       "task": "https://zecore.zebrands.mx/app/delivery-task/6fbbce0ca2"
+    },
+    "SAL-ORD-2611276a6491ce|126721": {
+      "data": "2026-12-17T17:41:43-03:00",
+      "sales_order": "SAL-ORD-2611276a6491ce",
+      "nf": "126721",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001267211865695387",
+      "arrangement": "RODONAVES - 2026-12-01 08:19:58",
+      "itens": 2,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/c5a0867552"
+    },
+    "SAL-ORD-26112634ba7898|126708": {
+      "data": "2026-12-17T17:42:26-03:00",
+      "sales_order": "SAL-ORD-26112634ba7898",
+      "nf": "126708",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261142418313000104550010001267081865667942",
+      "arrangement": "RODONAVES - 2026-12-01 08:19:58",
+      "itens": 5,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/7961e27015"
+    },
+    "SAL-ORD-2612105014993b|129815": {
+      "data": "2026-12-17T17:43:28-03:00",
+      "sales_order": "SAL-ORD-2612105014993b",
+      "nf": "129815",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001298151913913780",
+      "arrangement": "RODONAVES - 2026-12-10 08:31:45",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/95f3c14c42"
+    },
+    "SAL-ORD-26112767fcee80|130206": {
+      "data": "2026-12-17T17:44:08-03:00",
+      "sales_order": "SAL-ORD-26112767fcee80",
+      "nf": "130206",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001302061246111419",
+      "arrangement": "RODONAVES - 2026-12-14 04:50:55",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/5fc4395778"
     }
   },
-  "atualizado_em": "2026-12-17T17:23:02-03:00",
-  "problemas": {}
+  "atualizado_em": "2026-12-17T17:44:08-03:00",
+  "problemas": {
+    "SAL-ORD-26120936c21fd3|129631": {
+      "vezes": 1,
+      "ultima": "2026-12-17T17:42:52-03:00",
+      "motivo": "Depois de salvar o botão não virou Submit — veja debug/",
+      "avisado_em": "2026-12-17T17:42:52-03:00"
+    }
+  }
 }
