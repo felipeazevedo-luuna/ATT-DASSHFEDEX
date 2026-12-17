@@ -22753,9 +22753,53 @@
       "arrangement": "Mira Transportes - 2026-12-07 08:45:12",
       "itens": 1,
       "task": "https://zecore.zebrands.mx/app/delivery-task/95b88cec39"
+    },
+    "SAL-ORD-2611227eb0cc19|124552": {
+      "data": "2026-12-17T11:21:45-03:00",
+      "sales_order": "SAL-ORD-2611227eb0cc19",
+      "nf": "124552",
+      "carrier": "Mira",
+      "status_transportadora": "MERCADORIA ENTREGUE",
+      "master_guide": "35261142418313000104550010001245521433968344",
+      "arrangement": "Mira Transportes - 2026-11-24 08:27:59",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/dabcef4ad3"
+    },
+    "SAL-ORD-261211d332796f|130167": {
+      "data": "2026-12-17T11:22:24-03:00",
+      "sales_order": "SAL-ORD-261211d332796f",
+      "nf": "130167",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001301671246039831",
+      "arrangement": "RODONAVES - 2026-12-14 04:50:55",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/6838732a61"
+    },
+    "SAL-ORD-2612127ca6b8d9|130164": {
+      "data": "2026-12-17T11:23:01-03:00",
+      "sales_order": "SAL-ORD-2612127ca6b8d9",
+      "nf": "130164",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001301641246036547",
+      "arrangement": "RODONAVES - 2026-12-14 04:50:55",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/f0e723ffa0"
+    },
+    "SAL-ORD-2612128b62d7c5|130125": {
+      "data": "2026-12-17T11:23:38-03:00",
+      "sales_order": "SAL-ORD-2612128b62d7c5",
+      "nf": "130125",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001301251245937399",
+      "arrangement": "RODONAVES - 2026-12-14 04:50:55",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/0c8c361586"
     }
   },
-  "atualizado_em": "2026-12-17T09:52:19-03:00",
+  "atualizado_em": "2026-12-17T11:23:38-03:00",
   "problemas": {
     "SAL-ORD-2611287fb9e3f2|126373": {
       "vezes": 1,
