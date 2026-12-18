@@ -23123,6 +23123,13 @@
       "task": "https://zecore.zebrands.mx/app/delivery-task/a0a45c195a"
     }
   },
-  "atualizado_em": "2026-12-17T22:42:00-03:00",
-  "problemas": {}
+  "atualizado_em": "2026-12-18T07:02:04-03:00",
+  "problemas": {
+    "SAL-ORD-2611228e5a6de6|129009": {
+      "vezes": 1,
+      "ultima": "2026-12-18T07:02:04-03:00",
+      "motivo": "Confirmei o Submit mas não consegui verificar que foi aceito. Confira o documento antes de rodar de novo — veja debug/",
+      "avisado_em": "2026-12-18T07:02:04-03:00"
+    }
+  }
 }
