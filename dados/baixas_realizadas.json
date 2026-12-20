@@ -23590,13 +23590,13 @@
       "origem": "ja_tinha_baixa"
     }
   },
-  "atualizado_em": "2026-12-20T14:19:20-03:00",
+  "atualizado_em": "2026-12-20T16:21:32-03:00",
   "problemas": {
     "SAL-ORD-261210cead6f17|130031": {
-      "vezes": 8,
-      "ultima": "2026-12-20T14:19:20-03:00",
+      "vezes": 9,
+      "ultima": "2026-12-20T16:21:32-03:00",
       "motivo": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".grid-row[data-idx]\").first.locator(\".btn-open-row\").first\n    - locator resolved to <div class=\"btn-open-row\">…</div>\n  - a",
-      "avisado_em": "2026-12-19T16:01:46-03:00"
+      "avisado_em": "2026-12-20T16:21:32-03:00"
     }
   }
 }
