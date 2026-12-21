@@ -23753,13 +23753,35 @@
       "arrangement": "Mira Transportes - 2026-12-09 08:37:42",
       "itens": 1,
       "task": "https://zecore.zebrands.mx/app/delivery-task/fdc714d7b0"
+    },
+    "SAL-ORD-2612173809282d|131210": {
+      "data": "2026-12-21T11:41:34-03:00",
+      "sales_order": "SAL-ORD-2612173809282d",
+      "nf": "131210",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001312101592584432",
+      "arrangement": "RODONAVES - 2026-12-18 05:02:36",
+      "itens": 2,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/2532ba56dd"
+    },
+    "SAL-ORD-261213d9c8668a|130844": {
+      "data": "2026-12-21T11:42:11-03:00",
+      "sales_order": "SAL-ORD-261213d9c8668a",
+      "nf": "130844",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001308441351007034",
+      "arrangement": "RODONAVES - 2026-12-15 05:01:01",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/4831f8fc64"
     }
   },
-  "atualizado_em": "2026-12-21T11:27:40-03:00",
+  "atualizado_em": "2026-12-21T11:42:46-03:00",
   "problemas": {
     "SAL-ORD-261210cead6f17|130031": {
-      "vezes": 14,
-      "ultima": "2026-12-21T09:21:33-03:00",
+      "vezes": 15,
+      "ultima": "2026-12-21T11:42:46-03:00",
       "motivo": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".grid-row[data-idx]\").first.locator(\".btn-open-row\").first\n    - locator resolved to <div class=\"btn-open-row\">…</div>\n  - a",
       "avisado_em": "2026-12-20T16:21:32-03:00"
     },
