@@ -23852,15 +23852,48 @@
       "arrangement": "Mira Transportes - 2026-12-10 05:00:19",
       "itens": 1,
       "task": "https://zecore.zebrands.mx/app/delivery-task/82a55279a0"
+    },
+    "SAL-ORD-26120140c371d7|128051": {
+      "data": "2026-12-21T14:01:51-03:00",
+      "sales_order": "SAL-ORD-26120140c371d7",
+      "nf": "128051",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001280511212083991",
+      "arrangement": "RODONAVES - 2026-12-03 08:16:39",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/af6aac7b2e"
+    },
+    "SAL-ORD-2612098f8e713d|129270": {
+      "data": "2026-12-21T14:02:28-03:00",
+      "sales_order": "SAL-ORD-2612098f8e713d",
+      "nf": "129270",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001292701814845114",
+      "arrangement": "RODONAVES - 2026-12-09 05:04:35",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/ce056b53e9"
+    },
+    "SAL-ORD-2612153b4cdb2a|130900": {
+      "data": "2026-12-21T14:03:05-03:00",
+      "sales_order": "SAL-ORD-2612153b4cdb2a",
+      "nf": "130900",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001309001419371551",
+      "arrangement": "RODONAVES - 2026-12-16 05:00:47",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/5cd1a523bf"
+    },
+    "SAL-ORD-261210cead6f17|130031": {
+      "data": "2026-12-21T14:03:11-03:00",
+      "sales_order": "SAL-ORD-261210cead6f17",
+      "nf": "130031",
+      "carrier": "Rodonaves",
+      "origem": "ja_tinha_baixa"
     }
   },
-  "atualizado_em": "2026-12-21T13:41:45-03:00",
-  "problemas": {
-    "SAL-ORD-261210cead6f17|130031": {
-      "vezes": 15,
-      "ultima": "2026-12-21T11:42:46-03:00",
-      "motivo": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".grid-row[data-idx]\").first.locator(\".btn-open-row\").first\n    - locator resolved to <div class=\"btn-open-row\">…</div>\n  - a",
-      "avisado_em": "2026-12-20T16:21:32-03:00"
-    }
-  }
+  "atualizado_em": "2026-12-21T14:03:11-03:00",
+  "problemas": {}
 }
