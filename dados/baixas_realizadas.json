@@ -24020,9 +24020,31 @@
       "nf": "129001",
       "carrier": "Rodonaves",
       "origem": "ja_tinha_baixa"
+    },
+    "SAL-ORD-26121677055a60|131081": {
+      "data": "2026-12-21T18:22:12-03:00",
+      "sales_order": "SAL-ORD-26121677055a60",
+      "nf": "131081",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001310811512418159",
+      "arrangement": "RODONAVES - 2026-12-17 06:55:16",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/0f1178e28d"
+    },
+    "SAL-ORD-2612164a4bb0ff|131083": {
+      "data": "2026-12-21T18:22:49-03:00",
+      "sales_order": "SAL-ORD-2612164a4bb0ff",
+      "nf": "131083",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001310831512434655",
+      "arrangement": "RODONAVES - 2026-12-17 06:55:16",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/2e21a78651"
     }
   },
-  "atualizado_em": "2026-12-21T18:01:19-03:00",
+  "atualizado_em": "2026-12-21T18:23:24-03:00",
   "problemas": {
     "SAL-ORD-261209423fbfdf|130033": {
       "vezes": 2,
@@ -24031,8 +24053,8 @@
       "avisado_em": "2026-12-21T15:23:19-03:00"
     },
     "SAL-ORD-26121078353c29|130030": {
-      "vezes": 1,
-      "ultima": "2026-12-21T16:02:35-03:00",
+      "vezes": 2,
+      "ultima": "2026-12-21T18:23:24-03:00",
       "motivo": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".grid-row[data-idx]\").first.locator(\".btn-open-row\").first\n    - locator resolved to <div class=\"btn-open-row\">…</div>\n  - a",
       "avisado_em": "2026-12-21T16:02:35-03:00"
     },
@@ -24041,6 +24063,12 @@
       "ultima": "2026-12-21T16:21:24-03:00",
       "motivo": "Depois de salvar o botão não virou Submit — veja debug/",
       "avisado_em": "2026-12-21T16:21:24-03:00"
+    },
+    "SAL-ORD-261210b5a223ea|130032": {
+      "vezes": 1,
+      "ultima": "2026-12-21T18:21:35-03:00",
+      "motivo": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".grid-row[data-idx]\").first.locator(\".btn-open-row\").first\n    - locator resolved to <div class=\"btn-open-row\">…</div>\n  - a",
+      "avisado_em": "2026-12-21T18:21:35-03:00"
     }
   }
 }
