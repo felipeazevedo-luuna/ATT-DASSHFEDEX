@@ -25455,7 +25455,7 @@
       "task": "https://zecore.zebrands.mx/app/delivery-task/af013ec3f4"
     }
   },
-  "atualizado_em": "2026-12-28T13:41:39-03:00",
+  "atualizado_em": "2026-12-28T14:23:25-03:00",
   "problemas": {
     "SAL-ORD-261209423fbfdf|130033": {
       "vezes": 14,
@@ -25486,6 +25486,24 @@
       "ultima": "2026-12-28T08:03:03-03:00",
       "motivo": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".grid-row[data-idx]\").first.locator(\".btn-open-row\").first\n    - locator resolved to <div class=\"btn-open-row\">…</div>\n  - a",
       "avisado_em": "2026-12-27T19:42:43-03:00"
+    },
+    "SAL-ORD-2612094a65009e|130036": {
+      "vezes": 1,
+      "ultima": "2026-12-28T14:21:58-03:00",
+      "motivo": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".grid-row[data-idx]\").first.locator(\".btn-open-row\").first\n    - locator resolved to <div class=\"btn-open-row\">…</div>\n  - a",
+      "avisado_em": "2026-12-28T14:21:58-03:00"
+    },
+    "SAL-ORD-26121666c44e61|131002": {
+      "vezes": 1,
+      "ultima": "2026-12-28T14:22:44-03:00",
+      "motivo": "a tela do pedido não carregou os itens (veja debug/)",
+      "avisado_em": "2026-12-28T14:22:44-03:00"
+    },
+    "SAL-ORD-261212d96b17d7|130690": {
+      "vezes": 1,
+      "ultima": "2026-12-28T14:23:24-03:00",
+      "motivo": "O documento aberto é Arrangement, não Delivery Task. Não vou mexer.",
+      "avisado_em": "2026-12-28T14:23:24-03:00"
     }
   }
 }
