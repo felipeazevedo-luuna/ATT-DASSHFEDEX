@@ -25206,35 +25206,35 @@
       "origem": "ja_tinha_baixa"
     }
   },
-  "atualizado_em": "2026-12-27T19:43:55-03:00",
+  "atualizado_em": "2026-12-27T22:04:08-03:00",
   "problemas": {
     "SAL-ORD-261209423fbfdf|130033": {
-      "vezes": 12,
-      "ultima": "2026-12-27T19:43:55-03:00",
+      "vezes": 13,
+      "ultima": "2026-12-27T22:04:07-03:00",
       "motivo": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".grid-row[data-idx]\").first.locator(\".btn-open-row\").first\n    - locator resolved to <div class=\"btn-open-row\">…</div>\n  - a",
-      "avisado_em": "2026-12-26T20:23:21-03:00"
+      "avisado_em": "2026-12-27T22:04:07-03:00"
     },
     "SAL-ORD-26121078353c29|130030": {
-      "vezes": 12,
-      "ultima": "2026-12-27T19:43:20-03:00",
+      "vezes": 13,
+      "ultima": "2026-12-27T22:03:33-03:00",
       "motivo": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".grid-row[data-idx]\").first.locator(\".btn-open-row\").first\n    - locator resolved to <div class=\"btn-open-row\">…</div>\n  - a",
-      "avisado_em": "2026-12-26T20:22:46-03:00"
+      "avisado_em": "2026-12-27T22:03:33-03:00"
     },
     "SAL-ORD-261210b5a223ea|130032": {
-      "vezes": 11,
-      "ultima": "2026-12-27T19:42:08-03:00",
+      "vezes": 12,
+      "ultima": "2026-12-27T22:02:23-03:00",
       "motivo": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".grid-row[data-idx]\").first.locator(\".btn-open-row\").first\n    - locator resolved to <div class=\"btn-open-row\">…</div>\n  - a",
-      "avisado_em": "2026-12-26T20:22:11-03:00"
+      "avisado_em": "2026-12-27T22:02:23-03:00"
     },
     "SAL-ORD-261211e7952869|130028": {
-      "vezes": 8,
-      "ultima": "2026-12-27T19:41:33-03:00",
+      "vezes": 9,
+      "ultima": "2026-12-27T22:01:48-03:00",
       "motivo": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".grid-row[data-idx]\").first.locator(\".btn-open-row\").first\n    - locator resolved to <div class=\"btn-open-row\">…</div>\n  - a",
       "avisado_em": "2026-12-27T19:41:33-03:00"
     },
     "SAL-ORD-261211918eb47f|130037": {
-      "vezes": 8,
-      "ultima": "2026-12-27T19:42:43-03:00",
+      "vezes": 9,
+      "ultima": "2026-12-27T22:02:58-03:00",
       "motivo": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".grid-row[data-idx]\").first.locator(\".btn-open-row\").first\n    - locator resolved to <div class=\"btn-open-row\">…</div>\n  - a",
       "avisado_em": "2026-12-27T19:42:43-03:00"
     }
