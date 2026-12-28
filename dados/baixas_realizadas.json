@@ -25387,9 +25387,31 @@
       "nf": "130016",
       "carrier": "Mira",
       "origem": "ja_tinha_baixa"
+    },
+    "SAL-ORD-261211b1f6cddb|129886": {
+      "data": "2026-12-28T12:01:57-03:00",
+      "sales_order": "SAL-ORD-261211b1f6cddb",
+      "nf": "129886",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001298866987645501",
+      "arrangement": "RODONAVES - 2026-12-11 07:32:45",
+      "itens": 2,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/235673ab6f"
+    },
+    "SAL-ORD-261219dff689d0|131395": {
+      "data": "2026-12-28T12:02:34-03:00",
+      "sales_order": "SAL-ORD-261219dff689d0",
+      "nf": "131395",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001313951852058606",
+      "arrangement": "RODONAVES - 2026-12-21 04:49:40",
+      "itens": 3,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/a755a89174"
     }
   },
-  "atualizado_em": "2026-12-28T11:41:18-03:00",
+  "atualizado_em": "2026-12-28T12:02:34-03:00",
   "problemas": {
     "SAL-ORD-261209423fbfdf|130033": {
       "vezes": 14,
