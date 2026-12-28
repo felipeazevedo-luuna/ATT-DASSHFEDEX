@@ -25508,9 +25508,31 @@
       "arrangement": "RODONAVES - 2026-12-15 05:01:01",
       "itens": 2,
       "task": "https://zecore.zebrands.mx/app/delivery-task/954b74cfa9"
+    },
+    "SAL-ORD-26121666c44e61|131002": {
+      "data": "2026-12-28T16:42:12-03:00",
+      "sales_order": "SAL-ORD-26121666c44e61",
+      "nf": "131002",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001310021432316941",
+      "arrangement": "RODONAVES - 2026-12-16 08:38:32",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/6a426ceb6d"
+    },
+    "SAL-ORD-261212d96b17d7|130690": {
+      "data": "2026-12-28T16:42:51-03:00",
+      "sales_order": "SAL-ORD-261212d96b17d7",
+      "nf": "130690",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001306901332984110",
+      "arrangement": "RODONAVES - 2026-12-15 05:01:01",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/f6801b1cb2"
     }
   },
-  "atualizado_em": "2026-12-28T16:22:26-03:00",
+  "atualizado_em": "2026-12-28T16:42:51-03:00",
   "problemas": {
     "SAL-ORD-261209423fbfdf|130033": {
       "vezes": 14,
@@ -25543,22 +25565,10 @@
       "avisado_em": "2026-12-27T19:42:43-03:00"
     },
     "SAL-ORD-2612094a65009e|130036": {
-      "vezes": 1,
-      "ultima": "2026-12-28T14:21:58-03:00",
+      "vezes": 2,
+      "ultima": "2026-12-28T16:41:34-03:00",
       "motivo": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".grid-row[data-idx]\").first.locator(\".btn-open-row\").first\n    - locator resolved to <div class=\"btn-open-row\">…</div>\n  - a",
       "avisado_em": "2026-12-28T14:21:58-03:00"
-    },
-    "SAL-ORD-26121666c44e61|131002": {
-      "vezes": 1,
-      "ultima": "2026-12-28T14:22:44-03:00",
-      "motivo": "a tela do pedido não carregou os itens (veja debug/)",
-      "avisado_em": "2026-12-28T14:22:44-03:00"
-    },
-    "SAL-ORD-261212d96b17d7|130690": {
-      "vezes": 1,
-      "ultima": "2026-12-28T14:23:24-03:00",
-      "motivo": "O documento aberto é Arrangement, não Delivery Task. Não vou mexer.",
-      "avisado_em": "2026-12-28T14:23:24-03:00"
     }
   }
 }
