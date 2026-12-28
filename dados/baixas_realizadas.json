@@ -25204,9 +25204,141 @@
       "nf": "126720",
       "carrier": "Rodonaves",
       "origem": "ja_tinha_baixa"
+    },
+    "SAL-ORD-26103104f8969c|119942": {
+      "data": "2026-12-28T09:21:26-03:00",
+      "sales_order": "SAL-ORD-26103104f8969c",
+      "nf": "119942",
+      "carrier": "Mira",
+      "status_transportadora": "MERCADORIA ENTREGUE",
+      "master_guide": "35261142418313000104550010001199421705177303",
+      "arrangement": "Mira Transportes - 2026-11-03 08:12:24",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/8fbbd59a31"
+    },
+    "SAL-ORD-261112ed5394e3|122624": {
+      "data": "2026-12-28T09:21:58-03:00",
+      "sales_order": "SAL-ORD-261112ed5394e3",
+      "nf": "122624",
+      "carrier": "Mira",
+      "status_transportadora": "MERCADORIA ENTREGUE",
+      "master_guide": "35261142418313000104550010001226241570144477",
+      "arrangement": "Mira Transportes - 2026-11-16 08:36:14",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/9def43f1ee"
+    },
+    "SAL-ORD-261126a213fcfa|125596": {
+      "data": "2026-12-28T09:22:31-03:00",
+      "sales_order": "SAL-ORD-261126a213fcfa",
+      "nf": "125596",
+      "carrier": "Mira",
+      "status_transportadora": "MERCADORIA ENTREGUE",
+      "master_guide": "35261142418313000104550010001255961709593810",
+      "arrangement": "Mira Transportes - 2026-11-27 13:08:50",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/d1a9d8ceb1"
+    },
+    "SAL-ORD-261124dabdcf7b|125016": {
+      "data": "2026-12-28T09:23:04-03:00",
+      "sales_order": "SAL-ORD-261124dabdcf7b",
+      "nf": "125016",
+      "carrier": "Mira",
+      "status_transportadora": "MERCADORIA ENTREGUE",
+      "master_guide": "35261142418313000104550010001250161606045995",
+      "arrangement": "Mira Transportes - 2026-11-25 08:22:10",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/1e7d1f4d7a"
+    },
+    "SAL-ORD-261206cff648df|128934": {
+      "data": "2026-12-28T09:23:41-03:00",
+      "sales_order": "SAL-ORD-261206cff648df",
+      "nf": "128934",
+      "carrier": "Mira",
+      "status_transportadora": "MERCADORIA ENTREGUE",
+      "master_guide": "35261242418313000104550010001289341644897051",
+      "arrangement": "Mira Transportes - 2026-12-07 08:45:12",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/429e7786f4"
+    },
+    "SAL-ORD-261205e92a42c5|128940": {
+      "data": "2026-12-28T09:24:17-03:00",
+      "sales_order": "SAL-ORD-261205e92a42c5",
+      "nf": "128940",
+      "carrier": "Mira",
+      "status_transportadora": "MERCADORIA ENTREGUE",
+      "master_guide": "35261242418313000104550010001289401644915286",
+      "arrangement": "Mira Transportes - 2026-12-07 08:45:12",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/26f7047ee5"
+    },
+    "SAL-ORD-261207f99317d2|128942": {
+      "data": "2026-12-28T09:24:54-03:00",
+      "sales_order": "SAL-ORD-261207f99317d2",
+      "nf": "128942",
+      "carrier": "Mira",
+      "status_transportadora": "MERCADORIA ENTREGUE",
+      "master_guide": "35261242418313000104550010001289421644922260",
+      "arrangement": "Mira Transportes - 2026-12-07 08:45:12",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/01179d2283"
+    },
+    "SAL-ORD-261207db33af21|129230": {
+      "data": "2026-12-28T09:25:30-03:00",
+      "sales_order": "SAL-ORD-261207db33af21",
+      "nf": "129230",
+      "carrier": "Mira",
+      "status_transportadora": "MERCADORIA ENTREGUE",
+      "master_guide": "35261242418313000104550010001292301814746030",
+      "arrangement": "Mira Transportes - 2026-12-09 05:04:21",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/003f99b947"
+    },
+    "SAL-ORD-26111711c3240b|125671": {
+      "data": "2026-12-28T09:26:46-03:00",
+      "sales_order": "SAL-ORD-26111711c3240b",
+      "nf": "125671",
+      "carrier": "Mira",
+      "status_transportadora": "MERCADORIA ENTREGUE",
+      "master_guide": "35261142418313000104550010001256711777718417",
+      "arrangement": "Mira Transportes - 2026-11-30 08:03:42",
+      "itens": 3,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/8d979fc541"
+    },
+    "SAL-ORD-261129eff66457|127223": {
+      "data": "2026-12-28T09:27:18-03:00",
+      "sales_order": "SAL-ORD-261129eff66457",
+      "nf": "127223",
+      "carrier": "Mira",
+      "status_transportadora": "MERCADORIA ENTREGUE",
+      "master_guide": "35261142418313000104550010001272231037824833",
+      "arrangement": "Mira Transportes - 2026-12-01 08:14:15",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/0f5e188e37"
+    },
+    "SAL-ORD-2612012b6e1e97|127395": {
+      "data": "2026-12-28T09:27:54-03:00",
+      "sales_order": "SAL-ORD-2612012b6e1e97",
+      "nf": "127395",
+      "carrier": "Mira",
+      "status_transportadora": "MERCADORIA ENTREGUE",
+      "master_guide": "35261242418313000104550010001273951125128896",
+      "arrangement": "Mira Transportes - 2026-12-02 08:34:50",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/9d781054cc"
+    },
+    "SAL-ORD-26120480a97582|128945": {
+      "data": "2026-12-28T09:28:31-03:00",
+      "sales_order": "SAL-ORD-26120480a97582",
+      "nf": "128945",
+      "carrier": "Mira",
+      "status_transportadora": "MERCADORIA ENTREGUE",
+      "master_guide": "35261242418313000104550010001289451644933400",
+      "arrangement": "Mira Transportes - 2026-12-07 08:45:12",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/6c76555493"
     }
   },
-  "atualizado_em": "2026-12-28T08:04:13-03:00",
+  "atualizado_em": "2026-12-28T09:28:31-03:00",
   "problemas": {
     "SAL-ORD-261209423fbfdf|130033": {
       "vezes": 14,
@@ -25237,6 +25369,12 @@
       "ultima": "2026-12-28T08:03:03-03:00",
       "motivo": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".grid-row[data-idx]\").first.locator(\".btn-open-row\").first\n    - locator resolved to <div class=\"btn-open-row\">…</div>\n  - a",
       "avisado_em": "2026-12-27T19:42:43-03:00"
+    },
+    "SAL-ORD-261210238a707f|130016": {
+      "vezes": 1,
+      "ultima": "2026-12-28T09:26:08-03:00",
+      "motivo": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".grid-row[data-idx]\").first.locator(\".btn-open-row\").first\n    - locator resolved to <div class=\"btn-open-row\">…</div>\n  - a",
+      "avisado_em": "2026-12-28T09:26:08-03:00"
     }
   }
 }
