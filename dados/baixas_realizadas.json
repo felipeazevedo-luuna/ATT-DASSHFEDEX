@@ -25779,9 +25779,53 @@
       "arrangement": "RODONAVES - 2026-12-09 08:37:54",
       "itens": 1,
       "task": "https://zecore.zebrands.mx/app/delivery-task/9498f5f225"
+    },
+    "SAL-ORD-2612152a265b3d|130833": {
+      "data": "2026-12-29T17:21:42-03:00",
+      "sales_order": "SAL-ORD-2612152a265b3d",
+      "nf": "130833",
+      "carrier": "Mira",
+      "status_transportadora": "MERCADORIA ENTREGUE",
+      "master_guide": "35261242418313000104550010001308331346459115",
+      "arrangement": "Mira Transportes - 2026-12-15 08:38:02",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/2dedb65748"
+    },
+    "SAL-ORD-2612146e33090a|130702": {
+      "data": "2026-12-29T17:22:50-03:00",
+      "sales_order": "SAL-ORD-2612146e33090a",
+      "nf": "130702",
+      "carrier": "Mira",
+      "status_transportadora": "MERCADORIA PRE-ENTREGUE (MOBILE)",
+      "master_guide": "35261242418313000104550010001307021333003728",
+      "arrangement": "Mira Transportes - 2026-12-15 05:00:49",
+      "itens": 3,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/0c32bb86ed"
+    },
+    "SAL-ORD-26121699284750|131085": {
+      "data": "2026-12-29T17:23:59-03:00",
+      "sales_order": "SAL-ORD-26121699284750",
+      "nf": "131085",
+      "carrier": "Mira",
+      "status_transportadora": "MERCADORIA ENTREGUE",
+      "master_guide": "35261242418313000104550010001310851512564219",
+      "arrangement": "Mira Transportes - 2026-12-17 09:52:53",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/f7c328333a"
+    },
+    "SAL-ORD-2612240647690e|131626": {
+      "data": "2026-12-29T17:25:54-03:00",
+      "sales_order": "SAL-ORD-2612240647690e",
+      "nf": "131626",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001316261456778753",
+      "arrangement": "RODONAVES - 2026-12-28 05:08:11",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/0c14f230b3"
     }
   },
-  "atualizado_em": "2026-12-29T16:22:33-03:00",
+  "atualizado_em": "2026-12-29T17:25:55-03:00",
   "problemas": {
     "SAL-ORD-261209423fbfdf|130033": {
       "vezes": 14,
@@ -25814,28 +25858,34 @@
       "avisado_em": "2026-12-29T08:23:46-03:00"
     },
     "SAL-ORD-2612094a65009e|130036": {
-      "vezes": 9,
-      "ultima": "2026-12-29T15:03:47-03:00",
+      "vezes": 10,
+      "ultima": "2026-12-29T17:24:42-03:00",
       "motivo": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".grid-row[data-idx]\").first.locator(\".btn-open-row\").first\n    - locator resolved to <div class=\"btn-open-row\">…</div>\n  - a",
       "avisado_em": "2026-12-29T15:03:47-03:00"
     },
     "SAL-ORD-26121052037a15|130015": {
-      "vezes": 7,
-      "ultima": "2026-12-29T15:04:22-03:00",
+      "vezes": 8,
+      "ultima": "2026-12-29T17:25:19-03:00",
       "motivo": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".grid-row[data-idx]\").first.locator(\".btn-open-row\").first\n    - locator resolved to <div class=\"btn-open-row\">…</div>\n  - a",
-      "avisado_em": "2026-12-28T17:22:41-03:00"
-    },
-    "SAL-ORD-2612240647690e|131626": {
-      "vezes": 2,
-      "ultima": "2026-12-29T15:05:45-03:00",
-      "motivo": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://zecore.zebrands.mx/app/arrangement/RODONAVES%20-%202026-12-28%2005%3A08%3A11\", waiting until \"domcontentloaded\"\n",
-      "avisado_em": "2026-12-29T12:44:46-03:00"
+      "avisado_em": "2026-12-29T17:25:19-03:00"
     },
     "SAL-ORD-261209ed70ad96|131605": {
       "vezes": 1,
       "ultima": "2026-12-29T15:43:56-03:00",
       "motivo": "Depois de salvar o botão não virou Submit — veja debug/",
       "avisado_em": "2026-12-29T15:43:56-03:00"
+    },
+    "SAL-ORD-2612100e27ea72|130014": {
+      "vezes": 1,
+      "ultima": "2026-12-29T17:22:18-03:00",
+      "motivo": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".grid-row[data-idx]\").first.locator(\".btn-open-row\").first\n    - locator resolved to <div class=\"btn-open-row\">…</div>\n  - a",
+      "avisado_em": "2026-12-29T17:22:18-03:00"
+    },
+    "SAL-ORD-2612086fa10f40|129231": {
+      "vezes": 1,
+      "ultima": "2026-12-29T17:23:25-03:00",
+      "motivo": "Depois de salvar o botão não virou Submit — veja debug/",
+      "avisado_em": "2026-12-29T17:23:25-03:00"
     }
   }
 }
