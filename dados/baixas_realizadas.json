@@ -25574,9 +25574,20 @@
       "arrangement": "RODONAVES - 2026-12-14 11:55:43",
       "itens": 1,
       "task": "https://zecore.zebrands.mx/app/delivery-task/5d61fc44eb"
+    },
+    "SAL-ORD-261221183be4a9|131464": {
+      "data": "2026-12-29T08:22:36-03:00",
+      "sales_order": "SAL-ORD-261221183be4a9",
+      "nf": "131464",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001314641864324356",
+      "arrangement": "RODONAVES - 2026-12-21 08:33:43",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/345fc5c86f"
     }
   },
-  "atualizado_em": "2026-12-29T08:02:15-03:00",
+  "atualizado_em": "2026-12-29T08:23:46-03:00",
   "problemas": {
     "SAL-ORD-261209423fbfdf|130033": {
       "vezes": 14,
@@ -25597,16 +25608,16 @@
       "avisado_em": "2026-12-27T22:02:23-03:00"
     },
     "SAL-ORD-261211e7952869|130028": {
-      "vezes": 10,
-      "ultima": "2026-12-28T08:01:52-03:00",
+      "vezes": 11,
+      "ultima": "2026-12-29T08:23:11-03:00",
       "motivo": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".grid-row[data-idx]\").first.locator(\".btn-open-row\").first\n    - locator resolved to <div class=\"btn-open-row\">…</div>\n  - a",
-      "avisado_em": "2026-12-27T19:41:33-03:00"
+      "avisado_em": "2026-12-29T08:23:11-03:00"
     },
     "SAL-ORD-261211918eb47f|130037": {
-      "vezes": 10,
-      "ultima": "2026-12-28T08:03:03-03:00",
+      "vezes": 11,
+      "ultima": "2026-12-29T08:23:46-03:00",
       "motivo": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".grid-row[data-idx]\").first.locator(\".btn-open-row\").first\n    - locator resolved to <div class=\"btn-open-row\">…</div>\n  - a",
-      "avisado_em": "2026-12-27T19:42:43-03:00"
+      "avisado_em": "2026-12-29T08:23:46-03:00"
     },
     "SAL-ORD-2612094a65009e|130036": {
       "vezes": 6,
@@ -25619,6 +25630,12 @@
       "ultima": "2026-12-29T08:02:15-03:00",
       "motivo": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".grid-row[data-idx]\").first.locator(\".btn-open-row\").first\n    - locator resolved to <div class=\"btn-open-row\">…</div>\n  - a",
       "avisado_em": "2026-12-28T17:22:41-03:00"
+    },
+    "SAL-ORD-261221f8962ff7|131465": {
+      "vezes": 1,
+      "ultima": "2026-12-29T08:22:00-03:00",
+      "motivo": "Confirmei o Submit mas não consegui verificar que foi aceito. Confira o documento antes de rodar de novo — veja debug/",
+      "avisado_em": "2026-12-29T08:22:00-03:00"
     }
   }
 }
