@@ -25864,7 +25864,7 @@
       "task": "https://zecore.zebrands.mx/app/delivery-task/89b8d48546"
     }
   },
-  "atualizado_em": "2026-12-30T15:21:50-03:00",
+  "atualizado_em": "2026-12-30T16:23:06-03:00",
   "problemas": {
     "SAL-ORD-261209423fbfdf|130033": {
       "vezes": 14,
@@ -25883,6 +25883,18 @@
       "ultima": "2026-12-28T08:02:28-03:00",
       "motivo": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".grid-row[data-idx]\").first.locator(\".btn-open-row\").first\n    - locator resolved to <div class=\"btn-open-row\">…</div>\n  - a",
       "avisado_em": "2026-12-27T22:02:23-03:00"
+    },
+    "SAL-ORD-26122462e9656c|131585": {
+      "vezes": 1,
+      "ultima": "2026-12-30T16:22:22-03:00",
+      "motivo": "Depois de salvar o botão não virou Submit — veja debug/",
+      "avisado_em": "2026-12-30T16:22:22-03:00"
+    },
+    "SAL-ORD-26122646066de6|131598": {
+      "vezes": 1,
+      "ultima": "2026-12-30T16:23:06-03:00",
+      "motivo": "Depois de salvar o botão não virou Submit — veja debug/",
+      "avisado_em": "2026-12-30T16:23:06-03:00"
     }
   }
 }
