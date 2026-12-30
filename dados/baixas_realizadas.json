@@ -25894,9 +25894,42 @@
       "nf": "129231",
       "carrier": "Mira",
       "origem": "ja_tinha_baixa"
+    },
+    "SAL-ORD-26112715c80cd1|126384": {
+      "data": "2026-12-30T11:22:23-03:00",
+      "sales_order": "SAL-ORD-26112715c80cd1",
+      "nf": "126384",
+      "carrier": "Mira",
+      "status_transportadora": "MERCADORIA ENTREGUE",
+      "master_guide": "35261142418313000104550010001263841865079056",
+      "arrangement": "Mira Transportes - 2026-12-01 08:20:44",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/799b92cdd6"
+    },
+    "SAL-ORD-26122600736558|131588": {
+      "data": "2026-12-30T11:22:59-03:00",
+      "sales_order": "SAL-ORD-26122600736558",
+      "nf": "131588",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001315881456611368",
+      "arrangement": "RODONAVES - 2026-12-28 05:08:11",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/08282a9a05"
+    },
+    "SAL-ORD-261210e16be759|131586": {
+      "data": "2026-12-30T11:23:35-03:00",
+      "sales_order": "SAL-ORD-261210e16be759",
+      "nf": "131586",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001315861456604740",
+      "arrangement": "RODONAVES - 2026-12-28 05:08:11",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/d3bdcabab7"
     }
   },
-  "atualizado_em": "2026-12-30T09:41:53-03:00",
+  "atualizado_em": "2026-12-30T11:23:35-03:00",
   "problemas": {
     "SAL-ORD-261209423fbfdf|130033": {
       "vezes": 14,
@@ -25921,6 +25954,12 @@
       "ultima": "2026-12-30T09:41:53-03:00",
       "motivo": "Confirmei o Submit mas não consegui verificar que foi aceito. Confira o documento antes de rodar de novo — veja debug/",
       "avisado_em": "2026-12-30T09:41:53-03:00"
+    },
+    "SAL-ORD-26121169e02038|130012": {
+      "vezes": 1,
+      "ultima": "2026-12-30T11:21:48-03:00",
+      "motivo": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".grid-row[data-idx]\").first.locator(\".btn-open-row\").first\n    - locator resolved to <div class=\"btn-open-row\">…</div>\n  - a",
+      "avisado_em": "2026-12-30T11:21:48-03:00"
     }
   }
 }
