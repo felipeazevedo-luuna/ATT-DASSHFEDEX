@@ -1,34 +1,5 @@
 {
   "baixas": {
-    "SAL-ORD-260915657aa3f5|114883": {
-      "data": "2026-10-01T15:09:41-03:00",
-      "sales_order": "SAL-ORD-260915657aa3f5",
-      "nf": "114883",
-      "carrier": "Fitlog",
-      "origem": "ja_tinha_baixa"
-    },
-    "SAL-ORD-260919e91d44f3|115349": {
-      "data": "2026-10-01T15:10:17-03:00",
-      "sales_order": "SAL-ORD-260919e91d44f3",
-      "nf": "115349",
-      "carrier": "Mira",
-      "status_transportadora": "MERCADORIA ENTREGUE",
-      "master_guide": "35260942418313000104550010001153491989976229",
-      "arrangement": "Mira Transportes - 2026-09-21 08:19:06",
-      "itens": 1,
-      "task": "https://zecore.zebrands.mx/app/delivery-task/28434ed7b3"
-    },
-    "SAL-ORD-260921ab768b05|115535": {
-      "data": "2026-10-01T15:10:53-03:00",
-      "sales_order": "SAL-ORD-260921ab768b05",
-      "nf": "115535",
-      "carrier": "Fitlog",
-      "status_transportadora": "MERCADORIA ENTREGUE",
-      "master_guide": "35260942418313000104550010001155351076493630",
-      "arrangement": "FITLOG TRANSPORTES E LOGISTICA LTDA - 2026-09-22 08:22:10",
-      "itens": 1,
-      "task": "https://zecore.zebrands.mx/app/delivery-task/c3d7ee34d8"
-    },
     "SAL-ORD-2609094aebfcf0|113978": {
       "data": "2026-10-01T16:42:39-03:00",
       "sales_order": "SAL-ORD-2609094aebfcf0",
@@ -25880,9 +25851,20 @@
       "nf": "130826",
       "carrier": "Rodonaves",
       "origem": "ja_tinha_baixa"
+    },
+    "SAL-ORD-261212d3fc5f67|130193": {
+      "data": "2026-12-30T15:21:49-03:00",
+      "sales_order": "SAL-ORD-261212d3fc5f67",
+      "nf": "130193",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001301931246085213",
+      "arrangement": "RODONAVES - 2026-12-14 04:50:55",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/89b8d48546"
     }
   },
-  "atualizado_em": "2026-12-30T15:04:23-03:00",
+  "atualizado_em": "2026-12-30T15:21:50-03:00",
   "problemas": {
     "SAL-ORD-261209423fbfdf|130033": {
       "vezes": 14,
