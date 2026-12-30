@@ -25835,7 +25835,7 @@
       "task": "https://zecore.zebrands.mx/app/delivery-task/d76f974945"
     }
   },
-  "atualizado_em": "2026-12-30T17:02:12-03:00",
+  "atualizado_em": "2026-12-30T17:42:29-03:00",
   "problemas": {
     "SAL-ORD-261209423fbfdf|130033": {
       "vezes": 14,
@@ -25866,6 +25866,12 @@
       "ultima": "2026-12-30T16:23:06-03:00",
       "motivo": "Depois de salvar o botão não virou Submit — veja debug/",
       "avisado_em": "2026-12-30T16:23:06-03:00"
+    },
+    "SAL-ORD-2612218d7f2cef|131592": {
+      "vezes": 1,
+      "ultima": "2026-12-30T17:42:29-03:00",
+      "motivo": "Depois de salvar o botão não virou Submit — veja debug/",
+      "avisado_em": "2026-12-30T17:42:29-03:00"
     }
   }
 }
