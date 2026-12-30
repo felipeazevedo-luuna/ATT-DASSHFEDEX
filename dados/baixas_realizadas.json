@@ -25896,7 +25896,7 @@
       "origem": "ja_tinha_baixa"
     }
   },
-  "atualizado_em": "2026-12-29T19:41:52-03:00",
+  "atualizado_em": "2026-12-30T09:41:53-03:00",
   "problemas": {
     "SAL-ORD-261209423fbfdf|130033": {
       "vezes": 14,
@@ -25915,6 +25915,12 @@
       "ultima": "2026-12-28T08:02:28-03:00",
       "motivo": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".grid-row[data-idx]\").first.locator(\".btn-open-row\").first\n    - locator resolved to <div class=\"btn-open-row\">…</div>\n  - a",
       "avisado_em": "2026-12-27T22:02:23-03:00"
+    },
+    "SAL-ORD-2612116748105b|130184": {
+      "vezes": 1,
+      "ultima": "2026-12-30T09:41:53-03:00",
+      "motivo": "Confirmei o Submit mas não consegui verificar que foi aceito. Confira o documento antes de rodar de novo — veja debug/",
+      "avisado_em": "2026-12-30T09:41:53-03:00"
     }
   }
 }
