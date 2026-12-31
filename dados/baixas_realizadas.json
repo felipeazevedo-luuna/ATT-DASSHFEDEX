@@ -1,34 +1,5 @@
 {
   "baixas": {
-    "SAL-ORD-2609081c3f9d46|113980": {
-      "data": "2026-10-02T09:02:54-03:00",
-      "sales_order": "SAL-ORD-2609081c3f9d46",
-      "nf": "113980",
-      "carrier": "Mira",
-      "status_transportadora": "MERCADORIA ENTREGUE",
-      "master_guide": "35260942418313000104550010001139801953884735",
-      "arrangement": "Mira Transportes - 2026-09-09 08:31:25",
-      "itens": 1,
-      "task": "https://zecore.zebrands.mx/app/delivery-task/9839d5ea8d"
-    },
-    "SAL-ORD-260910cc125515|114102": {
-      "data": "2026-10-02T09:21:13-03:00",
-      "sales_order": "SAL-ORD-260910cc125515",
-      "nf": "114102",
-      "carrier": "Fitlog",
-      "origem": "ja_tinha_baixa"
-    },
-    "SAL-ORD-260923de81a038|115641": {
-      "data": "2026-10-02T09:21:49-03:00",
-      "sales_order": "SAL-ORD-260923de81a038",
-      "nf": "115641",
-      "carrier": "Fitlog",
-      "status_transportadora": "MERCADORIA ENTREGUE",
-      "master_guide": "35260942418313000104550010001156411163530820",
-      "arrangement": "FITLOG TRANSPORTES E LOGISTICA LTDA - 2026-09-23 08:30:23",
-      "itens": 1,
-      "task": "https://zecore.zebrands.mx/app/delivery-task/89e7ba8681"
-    },
     "SAL-ORD-2609298a0e54aa|116213": {
       "data": "2026-10-02T15:41:38-03:00",
       "sales_order": "SAL-ORD-2609298a0e54aa",
@@ -25888,9 +25859,20 @@
       "arrangement": "Mira Transportes - 2026-12-10 08:31:32",
       "itens": 1,
       "task": "https://zecore.zebrands.mx/app/delivery-task/e48908edb6"
+    },
+    "SAL-ORD-26121277c10358|131001": {
+      "data": "2026-12-31T11:03:11-03:00",
+      "sales_order": "SAL-ORD-26121277c10358",
+      "nf": "131001",
+      "carrier": "Rodonaves",
+      "status_transportadora": "ENTREGA FINALIZADA",
+      "master_guide": "35261242418313000104550010001310011432299713",
+      "arrangement": "RODONAVES - 2026-12-16 08:38:32",
+      "itens": 1,
+      "task": "https://zecore.zebrands.mx/app/delivery-task/d901968a8e"
     }
   },
-  "atualizado_em": "2026-12-30T21:43:55-03:00",
+  "atualizado_em": "2026-12-31T11:03:12-03:00",
   "problemas": {
     "SAL-ORD-261209423fbfdf|130033": {
       "vezes": 14,
@@ -25909,6 +25891,12 @@
       "ultima": "2026-12-28T08:02:28-03:00",
       "motivo": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".grid-row[data-idx]\").first.locator(\".btn-open-row\").first\n    - locator resolved to <div class=\"btn-open-row\">…</div>\n  - a",
       "avisado_em": "2026-12-27T22:02:23-03:00"
+    },
+    "SAL-ORD-2612135cc85ec8|130146": {
+      "vezes": 1,
+      "ultima": "2026-12-31T11:02:38-03:00",
+      "motivo": "Confirmei o Submit mas não consegui verificar que foi aceito. Confira o documento antes de rodar de novo — veja debug/",
+      "avisado_em": "2026-12-31T11:02:38-03:00"
     }
   }
 }
